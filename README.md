@@ -1,8 +1,8 @@
 
 - 🔭 I’m currently working on improving my programming skills.
-- 🌱 I’m currently learning Python and exploring Java.
+- 🌱 I’m currently learning C++ and exploring Java.
 - 👯 I’m looking to collaborate on student tech projects.
-- 🤔 I’m looking for help with data science and machine learning basics.
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sanvii_.77) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sanvi ov) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanviov77@gmail.com) 
